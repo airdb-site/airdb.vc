@@ -796,3 +796,11 @@ html.js .reveal.in {
     transition: none;
   }
 }
+
+.hero-sub { text-wrap: pretty; }
+.hero-cta .btn { min-height: 44px; }
+@media (max-width: 480px) {
+  .hero-eyebrow { text-wrap: balance; line-height: 1.7; }
+  .hero-cta { row-gap: 12px; }
+  .hero-cta .btn { flex: 1 1 auto; justify-content: center; }
+}
